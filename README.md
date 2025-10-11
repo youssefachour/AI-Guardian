@@ -1,4 +1,3 @@
-# AI-Guardian
 # 🧠 AI-Guardian
 
 **AI-Guardian** est un système intelligent de détection d’anomalies réseau et système, combinant **Zeek**, **Machine Learning (Isolation Forest)** et **Streamlit** pour offrir une surveillance en temps réel et une visualisation claire des menaces.
