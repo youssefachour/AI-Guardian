@@ -1,0 +1,16 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	x509
+#open	2025-10-11-14-44-20
+#fields	ts	fingerprint	certificate.version	certificate.serial	certificate.subject	certificate.issuer	certificate.not_valid_before	certificate.not_valid_after	certificate.key_alg	certificate.sig_alg	certificate.key_type	certificate.key_length	certificate.exponent	certificate.curve	san.dns	san.uri	san.email	san.ip	basic_constraints.ca	basic_constraints.path_len	host_cert	client_cert
+#types	time	string	count	string	string	string	time	time	string	string	string	count	string	string	vector[string]	vector[string]	vector[string]	vector[addr]	bool	count	bool	bool
+1760190260.916647	08ee15ba36e262b1b49f9a5f1dfd1da09cdbf254d96d202170bd29d633944546	3	05B07CB016BA2B29A42A1FA794C5FBEA	CN=data.grammarly.com	CN=Amazon RSA 2048 M03,O=Amazon,C=US	1744675200.000000	1778716799.000000	rsaEncryption	sha256WithRSAEncryption	rsa	2048	65537	-	data.grammarly.com	-	-	-	F	-	T	F
+1760190262.766585	0608e5542a5a93e021fb2046d82d6206f21ae65793d78da23e3b7bf4a33c3a26	3	018E6D8AE2CD17AD00AF947BCF7CA9C7	CN=gnar.grammarly.com	CN=Amazon RSA 2048 M03,O=Amazon,C=US	1751760000.000000	1785887999.000000	rsaEncryption	sha256WithRSAEncryption	rsa	2048	65537	-	gnar.grammarly.com	-	-	-	F	-	T	F
+1760190437.089815	ff8ee9be30e54f9d862d1c93e2dfb24aff3478e4b25300bb53383bc9f37fd9e0	3	0E2C7F5604E44C31EF11A102DBDB00F0	CN=extension.femetrics.grammarly.io	CN=Amazon RSA 2048 M03,O=Amazon,C=US	1746057600.000000	1780271999.000000	rsaEncryption	sha256WithRSAEncryption	rsa	2048	65537	-	extension.femetrics.grammarly.io	-	-	-	F	-	T	F
+1760191785.107015	77d80aead99cdbddb46110aa62ef60e406c6d3292274870667a5aed574044099	3	039ABFFDB0F0AE231F399339A4F35933	CN=incoming.telemetry.mozilla.org,O=Mozilla Corporation,L=San Francisco,ST=California,C=US	CN=DigiCert TLS RSA SHA256 2020 CA1,O=DigiCert Inc,C=US	1730073600.000000	1763596799.000000	rsaEncryption	sha256WithRSAEncryption	rsa	2048	65537	-	incoming.telemetry.mozilla.org	-	-	-	F	-	T	F
+1760191885.402162	eb5dec2c5e2c5cebc9c3c6a0c4fa9e422226feaeb83032c1b66748f7d3cc820d	3	06D66B49E3F998BBA1FAA2EE6F9740816543	CN=firefox.settings.services.mozilla.com	CN=R10,O=Let's Encrypt,C=US	1755279635.000000	1763055634.000000	rsaEncryption	sha256WithRSAEncryption	rsa	2048	65537	-	firefox.settings.services.mozilla.com	-	-	-	F	-	T	F
+1760193671.254544	372556a852ddf6faeec010b0978552a27b9eb20d932267f5666becc848eab44f	3	06B0989CCEC47586312572ECCC43592B	CN=in.grammarly.com	CN=Amazon RSA 2048 M02,O=Amazon,C=US	1742860800.000000	1777075199.000000	rsaEncryption	sha256WithRSAEncryption	rsa	2048	65537	-	in.grammarly.com	-	-	-	F	-	T	F
+emetry.mozilla.org	-	-	-	F	-	T	F
+1760193671.254545	372556a852ddf6faeec010b0978552a27b9eb20d932267f5666becc848eab44f	3	06B0989CCEC47586312572ECCC43592B	CN=in.grammarly.com	CN=Amazon RSA 2048 M02,O=Amazon,C=US	1742860800.000000	1777075199.000000	rsaEncryption	sha256WithRSAEncryption	rsa	2048	65537	-	in.grammarly.com	-	-	-	F	-	T	F

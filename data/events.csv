@@ -1,0 +1,301 @@
+timestamp,raw,cpu_percent,mem_percent,num_procs
+2025-10-11T11:34:08.755366,Oct 11 11:30:31 testhost sshd: Failed password for invalid user admin from youssef port 55874 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755377,Oct 11 11:30:31 testhost sshd: Failed password for youssef from 45.33.32.1 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755378,Oct 11 11:30:32 testhost sshd: Failed password for ubuntu from 8.8.8.8 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755380,Oct 11 11:30:32 testhost sshd: Failed password for guest from 8.8.8.8 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755381,Oct 11 11:30:32 testhost sshd: Accepted password for root from 192.168.1.10 port 22 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755383,Oct 11 11:30:32 testhost sshd: Accepted password for guest from 10.0.0.5 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755384,Oct 11 11:30:33 testhost sshd: Accepted password for root from 192.168.1.10 port 22 ssh2,1.7,8.9,360
+2025-10-11T11:34:08.755386,Oct 11 11:30:33 testhost sshd: Failed password for guest from 192.168.1.10 port 22 ssh2,1.7,8.9,360
+2025-10-11T11:34:08.755387,Oct 11 11:30:33 testhost sshd: Failed password for root from 45.33.32.1 port 22 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755388,Oct 11 11:30:34 testhost sshd: Failed password for youssef from 10.0.0.5 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755390,Oct 11 11:30:34 testhost sshd: Failed password for invalid user admin from root port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755391,Oct 11 11:30:35 testhost sshd: Failed password for invalid user admin from ubuntu port 55874 ssh2,1.7,8.9,360
+2025-10-11T11:34:08.755392,Oct 11 11:30:35 testhost sshd: Failed password for invalid user admin from ubuntu port 55874 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755394,Oct 11 11:30:35 testhost sshd: Accepted password for guest from 8.8.8.8 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755395,Oct 11 11:30:35 testhost sshd: Accepted password for youssef from 45.33.32.1 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755396,Oct 11 11:30:36 testhost sshd: Failed password for invalid user admin from guest port 55874 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755398,Oct 11 11:30:36 testhost sshd: Failed password for root from 45.33.32.1 port 22 ssh2,1.7,8.9,360
+2025-10-11T11:34:08.755399,Oct 11 11:30:36 testhost sshd: Failed password for guest from 8.8.8.8 port 22 ssh2,1.7,8.9,360
+2025-10-11T11:34:08.755402,Oct 11 11:30:37 testhost sshd: Accepted password for guest from 45.33.32.1 port 22 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755404,Oct 11 11:30:37 testhost sshd: Failed password for guest from 10.0.0.5 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755405,Oct 11 11:30:38 testhost sshd: Failed password for invalid user admin from ubuntu port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755406,Oct 11 11:30:38 testhost sshd: Failed password for youssef from 10.0.0.5 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755408,Oct 11 11:30:39 testhost sshd: Accepted password for guest from 192.168.1.10 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755409,Oct 11 11:30:39 testhost sshd: Failed password for invalid user admin from root port 55874 ssh2,1.7,8.9,360
+2025-10-11T11:34:08.755410,Oct 11 11:30:39 testhost sshd: Accepted password for root from 45.33.32.1 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755412,Oct 11 11:30:40 testhost sshd: Accepted password for youssef from 8.8.8.8 port 22 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755413,Oct 11 11:30:40 testhost sshd: Failed password for invalid user admin from guest port 55874 ssh2,2.5,8.9,360
+2025-10-11T11:34:08.755414,Oct 11 11:30:40 testhost sshd: Failed password for youssef from 10.0.0.5 port 22 ssh2,9.9,8.9,360
+2025-10-11T11:34:08.755416,Oct 11 11:30:41 testhost sshd: Failed password for invalid user admin from youssef port 55874 ssh2,11.0,8.9,360
+2025-10-11T11:34:08.755417,Oct 11 11:30:41 testhost sshd: Failed password for root from 45.33.32.1 port 22 ssh2,9.2,8.9,360
+2025-10-11T11:34:08.755418,Oct 11 11:30:41 testhost sshd: Failed password for invalid user admin from ubuntu port 55874 ssh2,9.2,8.9,360
+2025-10-11T11:34:08.755419,Oct 11 11:30:42 testhost sshd: Accepted password for ubuntu from 192.168.1.10 port 22 ssh2,5.8,8.9,360
+2025-10-11T11:34:08.755421,Oct 11 11:30:42 testhost sshd: Failed password for guest from 8.8.8.8 port 22 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755422,Oct 11 11:30:42 testhost sshd: Failed password for invalid user admin from root port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755423,Oct 11 11:30:43 testhost sshd: Accepted password for guest from 8.8.8.8 port 22 ssh2,1.6,8.9,360
+2025-10-11T11:34:08.755424,Oct 11 11:30:43 testhost sshd: Accepted password for guest from 10.0.0.5 port 22 ssh2,1.7,8.9,360
+2025-10-11T11:34:08.755426,Oct 11 11:30:44 testhost sshd: Accepted password for youssef from 45.33.32.1 port 22 ssh2,1.7,8.9,360
+2025-10-11T11:34:08.755427,Oct 11 11:30:44 testhost sshd: Failed password for guest from 10.0.0.5 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755428,Oct 11 11:30:44 testhost sshd: Failed password for youssef from 45.33.32.1 port 22 ssh2,1.7,8.9,360
+2025-10-11T11:34:08.755432,Oct 11 11:30:45 testhost sshd: Failed password for ubuntu from 192.168.1.10 port 22 ssh2,10.8,8.9,360
+2025-10-11T11:34:08.755434,Oct 11 11:30:45 testhost sshd: Accepted password for ubuntu from 8.8.8.8 port 22 ssh2,11.0,8.9,360
+2025-10-11T11:34:08.755437,Oct 11 11:30:45 testhost sshd: Failed password for invalid user admin from root port 55874 ssh2,12.7,8.9,360
+2025-10-11T11:34:08.755438,Oct 11 11:30:46 testhost sshd: Failed password for invalid user admin from ubuntu port 55874 ssh2,8.5,8.9,360
+2025-10-11T11:34:08.755439,Oct 11 11:30:46 testhost sshd: Failed password for invalid user admin from ubuntu port 55874 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755441,Oct 11 11:30:47 testhost sshd: Failed password for invalid user admin from youssef port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755442,Oct 11 11:30:47 testhost sshd: Failed password for invalid user admin from youssef port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755443,Oct 11 11:30:47 testhost sshd: Failed password for ubuntu from 10.0.0.5 port 22 ssh2,1.7,8.9,360
+2025-10-11T11:34:08.755444,Oct 11 11:30:48 testhost sshd: Accepted password for guest from 45.33.32.1 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755446,Oct 11 11:30:48 testhost sshd: Accepted password for root from 45.33.32.1 port 22 ssh2,9.4,8.9,360
+2025-10-11T11:34:08.755449,Oct 11 11:30:49 testhost sshd: Failed password for youssef from 10.0.0.5 port 22 ssh2,12.6,8.9,360
+2025-10-11T11:34:08.755450,Oct 11 11:30:49 testhost sshd: Failed password for youssef from 8.8.8.8 port 22 ssh2,14.4,8.9,360
+2025-10-11T11:34:08.755451,Oct 11 11:30:49 testhost sshd: Failed password for invalid user admin from ubuntu port 55874 ssh2,13.7,8.9,360
+2025-10-11T11:34:08.755453,Oct 11 11:30:50 testhost sshd: Failed password for invalid user admin from ubuntu port 55874 ssh2,7.6,8.9,360
+2025-10-11T11:34:08.755454,Oct 11 11:30:50 testhost sshd: Accepted password for ubuntu from 45.33.32.1 port 22 ssh2,5.0,8.9,360
+2025-10-11T11:34:08.755455,Oct 11 11:30:50 testhost sshd: Accepted password for youssef from 10.0.0.5 port 22 ssh2,5.0,8.9,360
+2025-10-11T11:34:08.755457,Oct 11 11:30:51 testhost sshd: Failed password for invalid user admin from youssef port 55874 ssh2,7.6,8.9,360
+2025-10-11T11:34:08.755458,Oct 11 11:30:51 testhost sshd: Failed password for ubuntu from 10.0.0.5 port 22 ssh2,5.0,8.9,360
+2025-10-11T11:34:08.755459,Oct 11 11:30:52 testhost sshd: sudo:     ubuntu : TTY=pts/0 ; PWD=/home/45.33.32.1 ; USER=root ; COMMAND=/bin/cat /etc/shadow,3.3,8.9,360
+2025-10-11T11:34:08.755460,Oct 11 11:30:52 testhost sshd: Failed password for invalid user admin from guest port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755462,Oct 11 11:30:52 testhost sshd: Failed password for invalid user admin from ubuntu port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755463,Oct 11 11:30:53 testhost sshd: Accepted password for youssef from 10.0.0.5 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755464,Oct 11 11:30:54 testhost sshd: Failed password for invalid user admin from youssef port 55874 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755467,Oct 11 11:30:54 testhost sshd: Accepted password for root from 8.8.8.8 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755469,Oct 11 11:30:54 testhost sshd: Failed password for invalid user admin from guest port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755470,Oct 11 11:30:55 testhost sshd: Failed password for invalid user admin from youssef port 55874 ssh2,1.6,8.9,360
+2025-10-11T11:34:08.755471,Oct 11 11:30:55 testhost sshd: Failed password for invalid user admin from youssef port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755472,Oct 11 11:30:55 testhost sshd: Accepted password for guest from 10.0.0.5 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755474,Oct 11 11:30:56 testhost sshd: Accepted password for root from 192.168.1.10 port 22 ssh2,5.8,8.9,360
+2025-10-11T11:34:08.755475,Oct 11 11:30:56 testhost sshd: Failed password for youssef from 8.8.8.8 port 22 ssh2,11.0,8.9,360
+2025-10-11T11:34:08.755476,Oct 11 11:30:56 testhost sshd: Failed password for youssef from 45.33.32.1 port 22 ssh2,11.8,8.9,360
+2025-10-11T11:34:08.755478,Oct 11 11:30:57 testhost sshd: Failed password for invalid user admin from root port 55874 ssh2,12.6,8.9,360
+2025-10-11T11:34:08.755479,Oct 11 11:30:57 testhost sshd: Failed password for ubuntu from 10.0.0.5 port 22 ssh2,6.7,8.9,360
+2025-10-11T11:34:08.755480,Oct 11 11:30:57 testhost sshd: Failed password for youssef from 8.8.8.8 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755481,Oct 11 11:30:57 testhost sshd: Failed password for root from 192.168.1.10 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755483,Oct 11 11:30:57 testhost sshd: Failed password for invalid user admin from ubuntu port 55874 ssh2,10.1,8.9,360
+2025-10-11T11:34:08.755484,Oct 11 11:30:58 testhost sshd: Accepted password for guest from 192.168.1.10 port 22 ssh2,15.4,8.9,360
+2025-10-11T11:34:08.755485,Oct 11 11:30:58 testhost sshd: Accepted password for youssef from 45.33.32.1 port 22 ssh2,14.4,8.9,360
+2025-10-11T11:34:08.755486,Oct 11 11:30:58 testhost sshd: Failed password for youssef from 8.8.8.8 port 22 ssh2,11.0,8.9,360
+2025-10-11T11:34:08.755488,Oct 11 11:30:59 testhost sshd: Failed password for guest from 45.33.32.1 port 22 ssh2,5.1,8.9,360
+2025-10-11T11:34:08.755489,Oct 11 11:30:59 testhost sshd: Failed password for root from 10.0.0.5 port 22 ssh2,2.5,8.9,360
+2025-10-11T11:34:08.755490,Oct 11 11:30:59 testhost sshd: Accepted password for youssef from 45.33.32.1 port 22 ssh2,2.5,8.9,360
+2025-10-11T11:34:08.755492,Oct 11 11:31:00 testhost sshd: Failed password for youssef from 8.8.8.8 port 22 ssh2,3.3,8.9,360
+2025-10-11T11:34:08.755494,Oct 11 11:31:00 testhost sshd: Failed password for guest from 10.0.0.5 port 22 ssh2,1.7,8.9,360
+2025-10-11T11:34:08.755496,Oct 11 11:31:01 testhost sshd: Failed password for youssef from 8.8.8.8 port 22 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755497,Oct 11 11:31:01 testhost sshd: Failed password for ubuntu from 10.0.0.5 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755498,Oct 11 11:31:02 testhost sshd: Failed password for invalid user admin from root port 55874 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755500,Oct 11 11:31:02 testhost sshd: Failed password for invalid user admin from root port 55874 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755501,Oct 11 11:31:02 testhost sshd: Failed password for youssef from 10.0.0.5 port 22 ssh2,2.5,8.9,360
+2025-10-11T11:34:08.755502,Oct 11 11:31:03 testhost sshd: Accepted password for root from 45.33.32.1 port 22 ssh2,12.7,8.9,360
+2025-10-11T11:34:08.755503,Oct 11 11:31:03 testhost sshd: Failed password for root from 10.0.0.5 port 22 ssh2,11.2,8.9,360
+2025-10-11T11:34:08.755505,Oct 11 11:31:04 testhost sshd: Failed password for ubuntu from 192.168.1.10 port 22 ssh2,13.4,8.9,360
+2025-10-11T11:34:08.755506,Oct 11 11:31:04 testhost sshd: Failed password for root from 192.168.1.10 port 22 ssh2,12.0,8.9,360
+2025-10-11T11:34:08.755507,Oct 11 11:31:04 testhost sshd: Accepted password for guest from 45.33.32.1 port 22 ssh2,2.5,8.9,360
+2025-10-11T11:34:08.755509,Oct 11 11:31:05 testhost sshd: sudo:     root : TTY=pts/0 ; PWD=/home/10.0.0.5 ; USER=root ; COMMAND=/bin/cat /etc/shadow,1.7,8.9,360
+2025-10-11T11:34:08.755510,Oct 11 11:31:05 testhost sshd: Failed password for ubuntu from 192.168.1.10 port 22 ssh2,3.3,8.9,360
+2025-10-11T11:34:08.755511,Oct 11 11:31:06 testhost sshd: Accepted password for ubuntu from 10.0.0.5 port 22 ssh2,3.3,8.9,360
+2025-10-11T11:34:08.755513,Oct 11 11:31:06 testhost sshd: Failed password for invalid user admin from ubuntu port 55874 ssh2,2.5,8.9,360
+2025-10-11T11:34:08.755514,Oct 11 11:31:07 testhost sshd: Failed password for invalid user admin from youssef port 55874 ssh2,4.1,8.9,360
+2025-10-11T11:34:08.755515,Oct 11 11:31:07 testhost sshd: Failed password for youssef from 8.8.8.8 port 22 ssh2,2.5,8.9,360
+2025-10-11T11:34:08.755518,Oct 11 11:31:08 testhost sshd: Failed password for ubuntu from 10.0.0.5 port 22 ssh2,4.2,8.9,360
+2025-10-11T11:34:08.755519,Oct 11 11:31:08 testhost sshd: Accepted password for guest from 8.8.8.8 port 22 ssh2,1.7,8.9,360
+2025-10-11T11:34:08.755522,Oct 11 11:31:08 testhost sshd: Failed password for youssef from 10.0.0.5 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755525,Oct 11 11:31:09 testhost sshd: Failed password for invalid user admin from guest port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755526,Oct 11 11:31:09 testhost sshd: Failed password for invalid user admin from root port 55874 ssh2,2.5,8.9,360
+2025-10-11T11:34:08.755527,Oct 11 11:31:09 testhost sshd: Failed password for invalid user admin from root port 55874 ssh2,1.7,8.9,360
+2025-10-11T11:34:08.755530,Oct 11 11:31:10 testhost sshd: Accepted password for root from 10.0.0.5 port 22 ssh2,3.3,8.9,360
+2025-10-11T11:34:08.755532,Oct 11 11:31:10 testhost sshd: Failed password for invalid user admin from root port 55874 ssh2,3.3,8.9,360
+2025-10-11T11:34:08.755533,Oct 11 11:31:11 testhost sshd: Failed password for guest from 45.33.32.1 port 22 ssh2,2.5,8.9,360
+2025-10-11T11:34:08.755534,Oct 11 11:31:11 testhost sshd: Failed password for invalid user admin from ubuntu port 55874 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755535,Oct 11 11:31:11 testhost sshd: Failed password for root from 10.0.0.5 port 22 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755537,Oct 11 11:31:11 testhost sshd: sudo:     root : TTY=pts/0 ; PWD=/home/192.168.1.10 ; USER=root ; COMMAND=/bin/cat /etc/shadow,1.7,8.9,360
+2025-10-11T11:34:08.755538,Oct 11 11:31:12 testhost sshd: Failed password for root from 8.8.8.8 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755539,Oct 11 11:31:12 testhost sshd: Accepted password for guest from 45.33.32.1 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755540,Oct 11 11:31:12 testhost sshd: Failed password for invalid user admin from youssef port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755542,Oct 11 11:31:13 testhost sshd: Accepted password for youssef from 45.33.32.1 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755543,Oct 11 11:31:13 testhost sshd: sudo:     guest : TTY=pts/0 ; PWD=/home/10.0.0.5 ; USER=root ; COMMAND=/bin/cat /etc/shadow,0.0,8.9,360
+2025-10-11T11:34:08.755544,Oct 11 11:31:13 testhost sshd: Accepted password for root from 8.8.8.8 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755546,Oct 11 11:31:14 testhost sshd: Failed password for invalid user admin from root port 55874 ssh2,1.7,8.9,360
+2025-10-11T11:34:08.755547,Oct 11 11:31:14 testhost sshd: Accepted password for guest from 192.168.1.10 port 22 ssh2,2.5,8.9,360
+2025-10-11T11:34:08.755548,Oct 11 11:31:14 testhost sshd: Failed password for invalid user admin from youssef port 55874 ssh2,1.7,8.9,360
+2025-10-11T11:34:08.755549,Oct 11 11:31:14 testhost sshd: Failed password for invalid user admin from youssef port 55874 ssh2,1.7,8.9,360
+2025-10-11T11:34:08.755551,Oct 11 11:31:15 testhost sshd: Failed password for ubuntu from 8.8.8.8 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755552,Oct 11 11:31:15 testhost sshd: Failed password for ubuntu from 8.8.8.8 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755553,Oct 11 11:31:15 testhost sshd: Failed password for guest from 10.0.0.5 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755556,Oct 11 11:31:16 testhost sshd: Failed password for ubuntu from 10.0.0.5 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755557,Oct 11 11:31:16 testhost sshd: Failed password for invalid user admin from ubuntu port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755559,Oct 11 11:31:17 testhost sshd: Accepted password for youssef from 192.168.1.10 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755560,Oct 11 11:31:17 testhost sshd: Failed password for invalid user admin from guest port 55874 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755561,Oct 11 11:31:18 testhost sshd: Failed password for invalid user admin from guest port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755563,Oct 11 11:31:18 testhost sshd: Accepted password for root from 10.0.0.5 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755564,Oct 11 11:31:18 testhost sshd: Failed password for invalid user admin from root port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755565,Oct 11 11:31:19 testhost sshd: Failed password for invalid user admin from guest port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755566,Oct 11 11:31:19 testhost sshd: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0,0.0,8.9,360
+2025-10-11T11:34:08.755568,Oct 11 11:31:19 testhost sshd: Failed password for invalid user admin from ubuntu port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755569,Oct 11 11:31:20 testhost sshd: Failed password for guest from 8.8.8.8 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755570,Oct 11 11:31:20 testhost sshd: Failed password for root from 45.33.32.1 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755571,Oct 11 11:31:20 testhost sshd: Accepted password for root from 45.33.32.1 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755573,Oct 11 11:31:21 testhost sshd: Accepted password for root from 45.33.32.1 port 22 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755574,Oct 11 11:31:21 testhost sshd: Accepted password for youssef from 8.8.8.8 port 22 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755575,Oct 11 11:31:21 testhost sshd: Failed password for ubuntu from 8.8.8.8 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755576,Oct 11 11:31:22 testhost sshd: Failed password for invalid user admin from root port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755578,Oct 11 11:31:23 testhost sshd: Accepted password for root from 45.33.32.1 port 22 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755579,Oct 11 11:31:23 testhost sshd: Accepted password for youssef from 8.8.8.8 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755580,Oct 11 11:31:23 testhost sshd: Failed password for invalid user admin from ubuntu port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755582,Oct 11 11:31:24 testhost sshd: Failed password for invalid user admin from youssef port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755584,Oct 11 11:31:24 testhost sshd: Accepted password for root from 10.0.0.5 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755586,Oct 11 11:31:24 testhost sshd: Failed password for youssef from 192.168.1.10 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755587,Oct 11 11:31:25 testhost sshd: Accepted password for ubuntu from 45.33.32.1 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755588,Oct 11 11:31:25 testhost sshd: Failed password for invalid user admin from root port 55874 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755590,Oct 11 11:31:26 testhost sshd: Failed password for youssef from 10.0.0.5 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755592,Oct 11 11:31:26 testhost sshd: Failed password for invalid user admin from root port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755594,Oct 11 11:31:26 testhost sshd: Failed password for ubuntu from 45.33.32.1 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755595,Oct 11 11:31:27 testhost sshd: Accepted password for guest from 45.33.32.1 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755596,Oct 11 11:31:27 testhost sshd: Accepted password for root from 192.168.1.10 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755598,Oct 11 11:31:27 testhost sshd: Accepted password for ubuntu from 192.168.1.10 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755600,Oct 11 11:31:28 testhost sshd: Failed password for invalid user admin from youssef port 55874 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755602,Oct 11 11:31:28 testhost sshd: Accepted password for youssef from 10.0.0.5 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755603,Oct 11 11:31:29 testhost sshd: Accepted password for ubuntu from 10.0.0.5 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755604,Oct 11 11:31:29 testhost sshd: Accepted password for youssef from 192.168.1.10 port 22 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755606,Oct 11 11:31:30 testhost sshd: Failed password for invalid user admin from guest port 55874 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755607,Oct 11 11:31:30 testhost sshd: Failed password for invalid user admin from youssef port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755608,Oct 11 11:31:30 testhost sshd: Failed password for invalid user admin from ubuntu port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755609,Oct 11 11:31:31 testhost sshd: Accepted password for guest from 10.0.0.5 port 22 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755611,Oct 11 11:31:31 testhost sshd: Failed password for guest from 8.8.8.8 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755612,Oct 11 11:31:31 testhost sshd: Accepted password for ubuntu from 8.8.8.8 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755613,Oct 11 11:31:31 testhost sshd: Failed password for ubuntu from 192.168.1.10 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755614,Oct 11 11:31:32 testhost sshd: Accepted password for youssef from 8.8.8.8 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755617,Oct 11 11:31:32 testhost sshd: Failed password for invalid user admin from root port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755620,Oct 11 11:31:33 testhost sshd: Failed password for guest from 10.0.0.5 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755622,Oct 11 11:31:33 testhost sshd: Failed password for root from 10.0.0.5 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755623,Oct 11 11:31:33 testhost sshd: Accepted password for youssef from 10.0.0.5 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755624,Oct 11 11:31:34 testhost sshd: Failed password for invalid user admin from youssef port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755626,Oct 11 11:31:34 testhost sshd: Accepted password for ubuntu from 45.33.32.1 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755627,Oct 11 11:31:35 testhost sshd: Accepted password for ubuntu from 8.8.8.8 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755628,Oct 11 11:31:35 testhost sshd: Failed password for ubuntu from 45.33.32.1 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755629,Oct 11 11:31:35 testhost sshd: Failed password for invalid user admin from guest port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755631,Oct 11 11:31:36 testhost sshd: Accepted password for ubuntu from 192.168.1.10 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755632,Oct 11 11:31:37 testhost sshd: Failed password for ubuntu from 45.33.32.1 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755633,Oct 11 11:31:37 testhost sshd: Failed password for ubuntu from 192.168.1.10 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755635,Oct 11 11:31:37 testhost sshd: Failed password for ubuntu from 192.168.1.10 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755636,Oct 11 11:31:37 testhost sshd: Accepted password for root from 45.33.32.1 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755637,Oct 11 11:31:38 testhost sshd: sudo:     youssef : TTY=pts/0 ; PWD=/home/45.33.32.1 ; USER=root ; COMMAND=/bin/cat /etc/shadow,0.0,8.9,360
+2025-10-11T11:34:08.755638,Oct 11 11:31:38 testhost sshd: Failed password for root from 10.0.0.5 port 22 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755640,Oct 11 11:31:38 testhost sshd: Accepted password for ubuntu from 192.168.1.10 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755641,Oct 11 11:31:39 testhost sshd: Accepted password for guest from 10.0.0.5 port 22 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755642,Oct 11 11:31:39 testhost sshd: Failed password for invalid user admin from guest port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755643,Oct 11 11:31:40 testhost sshd: Failed password for ubuntu from 8.8.8.8 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755645,Oct 11 11:31:40 testhost sshd: Accepted password for guest from 192.168.1.10 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755648,Oct 11 11:31:40 testhost sshd: Accepted password for ubuntu from 10.0.0.5 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755649,Oct 11 11:31:40 testhost sshd: sudo:     youssef : TTY=pts/0 ; PWD=/home/192.168.1.10 ; USER=root ; COMMAND=/bin/cat /etc/shadow,0.0,8.9,360
+2025-10-11T11:34:08.755650,Oct 11 11:31:41 testhost sshd: Accepted password for ubuntu from 192.168.1.10 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755651,Oct 11 11:31:41 testhost sshd: Failed password for root from 10.0.0.5 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755653,Oct 11 11:31:42 testhost sshd: Failed password for root from 192.168.1.10 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755654,Oct 11 11:31:42 testhost sshd: Accepted password for guest from 45.33.32.1 port 22 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755655,Oct 11 11:31:43 testhost sshd: Failed password for invalid user admin from youssef port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755657,Oct 11 11:31:43 testhost sshd: Failed password for invalid user admin from youssef port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755658,Oct 11 11:31:43 testhost sshd: Failed password for invalid user admin from root port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755659,Oct 11 11:31:43 testhost sshd: Failed password for invalid user admin from youssef port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755660,Oct 11 11:31:44 testhost sshd: Failed password for ubuntu from 45.33.32.1 port 22 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755662,Oct 11 11:31:44 testhost sshd: Failed password for invalid user admin from ubuntu port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755663,Oct 11 11:31:44 testhost sshd: Failed password for invalid user admin from youssef port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755666,Oct 11 11:31:45 testhost sshd: Failed password for root from 192.168.1.10 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755667,Oct 11 11:31:45 testhost sshd: Failed password for invalid user admin from root port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755668,Oct 11 11:31:46 testhost sshd: Failed password for invalid user admin from root port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755670,Oct 11 11:31:46 testhost sshd: Failed password for ubuntu from 45.33.32.1 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755671,Oct 11 11:31:46 testhost sshd: Accepted password for guest from 10.0.0.5 port 22 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755672,Oct 11 11:31:46 testhost sshd: Accepted password for youssef from 192.168.1.10 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755673,Oct 11 11:31:47 testhost sshd: Accepted password for youssef from 8.8.8.8 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755675,Oct 11 11:31:47 testhost sshd: Failed password for guest from 192.168.1.10 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755676,Oct 11 11:31:47 testhost sshd: Failed password for youssef from 192.168.1.10 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755677,Oct 11 11:31:48 testhost sshd: Accepted password for youssef from 192.168.1.10 port 22 ssh2,1.6,8.9,360
+2025-10-11T11:34:08.755680,Oct 11 11:31:48 testhost sshd: Failed password for youssef from 8.8.8.8 port 22 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755681,Oct 11 11:31:48 testhost sshd: Failed password for youssef from 192.168.1.10 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755683,Oct 11 11:31:48 testhost sshd: Accepted password for youssef from 8.8.8.8 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755686,Oct 11 11:31:48 testhost sshd: Failed password for invalid user admin from root port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755687,Oct 11 11:31:49 testhost sshd: Failed password for invalid user admin from root port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755688,Oct 11 11:31:49 testhost sshd: Accepted password for guest from 10.0.0.5 port 22 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755689,Oct 11 11:31:49 testhost sshd: Failed password for root from 45.33.32.1 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755691,Oct 11 11:31:49 testhost sshd: Accepted password for ubuntu from 10.0.0.5 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755692,Oct 11 11:31:50 testhost sshd: Accepted password for guest from 192.168.1.10 port 22 ssh2,2.5,8.9,360
+2025-10-11T11:34:08.755693,Oct 11 11:31:50 testhost sshd: Failed password for ubuntu from 8.8.8.8 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755694,Oct 11 11:31:50 testhost sshd: Failed password for invalid user admin from root port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755696,Oct 11 11:31:50 testhost sshd: Failed password for invalid user admin from root port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755697,Oct 11 11:31:51 testhost sshd: Failed password for invalid user admin from ubuntu port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755698,Oct 11 11:31:51 testhost sshd: Failed password for invalid user admin from ubuntu port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755699,Oct 11 11:31:52 testhost sshd: Failed password for youssef from 45.33.32.1 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755701,Oct 11 11:31:52 testhost sshd: Accepted password for youssef from 10.0.0.5 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755702,Oct 11 11:31:52 testhost sshd: Failed password for invalid user admin from youssef port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755703,Oct 11 11:31:53 testhost sshd: Accepted password for youssef from 45.33.32.1 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755705,Oct 11 11:31:53 testhost sshd: Failed password for invalid user admin from youssef port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755706,Oct 11 11:31:53 testhost sshd: Failed password for guest from 45.33.32.1 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755707,Oct 11 11:31:54 testhost sshd: Failed password for youssef from 45.33.32.1 port 22 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755711,Oct 11 11:31:54 testhost sshd: Accepted password for root from 10.0.0.5 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755713,Oct 11 11:31:54 testhost sshd: Accepted password for root from 10.0.0.5 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755714,Oct 11 11:31:55 testhost sshd: Failed password for invalid user admin from ubuntu port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755715,Oct 11 11:31:55 testhost sshd: Failed password for root from 192.168.1.10 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755717,Oct 11 11:31:55 testhost sshd: Failed password for invalid user admin from youssef port 55874 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755718,Oct 11 11:31:56 testhost sshd: Failed password for ubuntu from 8.8.8.8 port 22 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755719,Oct 11 11:31:56 testhost sshd: Failed password for root from 10.0.0.5 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755721,Oct 11 11:31:56 testhost sshd: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0,0.0,8.9,360
+2025-10-11T11:34:08.755722,Oct 11 11:31:57 testhost sshd: Accepted password for youssef from 8.8.8.8 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755723,Oct 11 11:31:57 testhost sshd: Failed password for youssef from 8.8.8.8 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755724,Oct 11 11:31:57 testhost sshd: Accepted password for youssef from 45.33.32.1 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755726,Oct 11 11:31:58 testhost sshd: Failed password for ubuntu from 8.8.8.8 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755727,Oct 11 11:31:58 testhost sshd: Accepted password for youssef from 192.168.1.10 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755728,Oct 11 11:31:59 testhost sshd: Failed password for guest from 8.8.8.8 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755729,Oct 11 11:31:59 testhost sshd: Accepted password for root from 192.168.1.10 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755731,Oct 11 11:32:00 testhost sshd: Failed password for ubuntu from 192.168.1.10 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755732,Oct 11 11:32:00 testhost sshd: Failed password for guest from 10.0.0.5 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755733,Oct 11 11:32:01 testhost sshd: Accepted password for guest from 45.33.32.1 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755734,Oct 11 11:32:01 testhost sshd: Accepted password for root from 192.168.1.10 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755736,Oct 11 11:32:01 testhost sshd: Accepted password for ubuntu from 45.33.32.1 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755737,Oct 11 11:32:01 testhost sshd: Failed password for invalid user admin from ubuntu port 55874 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755741,Oct 11 11:32:01 testhost sshd: Failed password for youssef from 192.168.1.10 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755743,Oct 11 11:32:02 testhost sshd: Failed password for ubuntu from 45.33.32.1 port 22 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755744,Oct 11 11:32:02 testhost sshd: Failed password for invalid user admin from guest port 55874 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755745,Oct 11 11:32:02 testhost sshd: Accepted password for guest from 8.8.8.8 port 22 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755746,Oct 11 11:32:02 testhost sshd: Failed password for youssef from 8.8.8.8 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755748,Oct 11 11:32:03 testhost sshd: Failed password for invalid user admin from ubuntu port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755749,Oct 11 11:32:03 testhost sshd: Failed password for ubuntu from 45.33.32.1 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755750,Oct 11 11:32:04 testhost sshd: Accepted password for root from 8.8.8.8 port 22 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755752,Oct 11 11:32:04 testhost sshd: Failed password for invalid user admin from root port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755753,Oct 11 11:32:04 testhost sshd: Failed password for invalid user admin from root port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755754,Oct 11 11:32:05 testhost sshd: Accepted password for youssef from 45.33.32.1 port 22 ssh2,1.7,8.9,360
+2025-10-11T11:34:08.755755,Oct 11 11:32:05 testhost sshd: Accepted password for youssef from 8.8.8.8 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755757,Oct 11 11:32:05 testhost sshd: Accepted password for guest from 192.168.1.10 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755758,Oct 11 11:32:06 testhost sshd: Failed password for invalid user admin from root port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755759,Oct 11 11:32:06 testhost sshd: Failed password for ubuntu from 45.33.32.1 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755765,Oct 11 11:32:06 testhost sshd: Accepted password for guest from 192.168.1.10 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755766,Oct 11 11:32:07 testhost sshd: Accepted password for guest from 192.168.1.10 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755768,Oct 11 11:32:07 testhost sshd: Accepted password for root from 192.168.1.10 port 22 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755769,Oct 11 11:32:07 testhost sshd: Failed password for invalid user admin from ubuntu port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755770,Oct 11 11:32:08 testhost sshd: Accepted password for guest from 8.8.8.8 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755771,Oct 11 11:32:08 testhost sshd: Failed password for youssef from 192.168.1.10 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755773,Oct 11 11:32:08 testhost sshd: Accepted password for root from 8.8.8.8 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755776,Oct 11 11:32:09 testhost sshd: Failed password for root from 8.8.8.8 port 22 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755777,Oct 11 11:32:09 testhost sshd: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0,0.0,8.9,360
+2025-10-11T11:34:08.755778,Oct 11 11:32:09 testhost sshd: Accepted password for youssef from 45.33.32.1 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755779,Oct 11 11:32:10 testhost sshd: Failed password for root from 192.168.1.10 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755781,Oct 11 11:32:10 testhost sshd: Accepted password for ubuntu from 8.8.8.8 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755782,Oct 11 11:32:11 testhost sshd: Failed password for ubuntu from 192.168.1.10 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755783,Oct 11 11:32:11 testhost sshd: Failed password for youssef from 192.168.1.10 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755785,Oct 11 11:32:12 testhost sshd: Failed password for invalid user admin from root port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755786,Oct 11 11:32:12 testhost sshd: Failed password for invalid user admin from ubuntu port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755787,Oct 11 11:32:12 testhost sshd: Failed password for invalid user admin from ubuntu port 55874 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755788,Oct 11 11:32:12 testhost sshd: Failed password for invalid user admin from root port 55874 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755790,Oct 11 11:32:13 testhost sshd: Failed password for root from 192.168.1.10 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755791,Oct 11 11:32:13 testhost sshd: Accepted password for guest from 45.33.32.1 port 22 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755792,Oct 11 11:32:13 testhost sshd: Failed password for root from 10.0.0.5 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755793,Oct 11 11:32:14 testhost sshd: Failed password for invalid user admin from root port 55874 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755795,Oct 11 11:32:14 testhost sshd: Failed password for invalid user admin from ubuntu port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755796,Oct 11 11:32:15 testhost sshd: Failed password for guest from 45.33.32.1 port 22 ssh2,0.8,8.9,360
+2025-10-11T11:34:08.755797,Oct 11 11:32:15 testhost sshd: Accepted password for ubuntu from 8.8.8.8 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755798,Oct 11 11:32:16 testhost sshd: Accepted password for youssef from 192.168.1.10 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755800,Oct 11 11:32:16 testhost sshd: Failed password for youssef from 10.0.0.5 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755801,Oct 11 11:32:16 testhost sshd: Accepted password for guest from 192.168.1.10 port 22 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755804,Oct 11 11:32:17 testhost sshd: Failed password for invalid user admin from root port 55874 ssh2,0.0,8.9,360
+2025-10-11T11:34:08.755805,Oct 11 11:32:17 testhost sshd: sudo:     youssef : TTY=pts/0 ; PWD=/home/192.168.1.10 ; USER=root ; COMMAND=/bin/cat /etc/shadow,0.0,8.9,360
+2025-10-11T11:34:08.755806,Oct 11 11:32:18 testhost sshd: Accepted password for guest from 192.168.1.10 port 22 ssh2,1.6,8.9,360
+2025-10-11T11:34:08.755809,Oct 11 11:32:18 testhost sshd: Failed password for ubuntu from 45.33.32.1 port 22 ssh2,0.0,8.9,360
